@@ -1,0 +1,7 @@
+{
+  "name": "tmdb-api-worker",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-10-02",
+  "workers_dev": true,
+  "routes": [{ "pattern": "tmdbapi.pengc.de5.net", "custom_domain": true }]
+}
