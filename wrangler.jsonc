@@ -5,6 +5,7 @@
   "compatibility_date": "2026-10-02",
   "workers_dev": true,
   "preview_urls": false,
+  "routes": [{ "pattern": "tmdb.pengc.de5.net", "custom_domain": true }],
   "cache": {
     "enabled": true,
     "cross_version_cache": true
