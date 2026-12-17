@@ -1,5 +1,5 @@
 {
-  "name": "tmdb-api-worker",
+  "name": "tmdb-image-worker",
   "main": "worker.mjs",
   "compatibility_date": "2026-10-02",
   "workers_dev": true,
